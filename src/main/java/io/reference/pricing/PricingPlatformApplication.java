@@ -10,7 +10,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  *    Camunda/Temporal-style workflow), and
  *  - CHOREOGRAPHY for the cross-context reaction after publish (catalog + search react to events
  *    with no central coordinator), including a compensating rollback.
- * This contrasts with the orchestration-only SAGA in the fintech-modernization repo.
+ * This contrasts with the orchestration-only SAGA in the payments-modernization-platform repo.
  */
 @SpringBootApplication
 public class PricingPlatformApplication {

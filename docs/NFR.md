@@ -1,4 +1,4 @@
-# Non-Functional Requirements (NFR): pricing-platform
+# Non-Functional Requirements (NFR): pricing-orchestration
 
 ## 1. Correctness (primary quality attribute)
 | ID | Requirement | Target |

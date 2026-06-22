@@ -1,11 +1,11 @@
-# Standard Operating Procedure (SOP): pricing-platform
+# Standard Operating Procedure (SOP): pricing-orchestration
 
 Operational runbook for the price-change platform. Audience: platform / merchandising ops.
 
 ## 1. Service
 | Component | Detail |
 |---|---|
-| pricing-platform | Spring Boot service, port 8083, `/actuator/health` |
+| pricing-orchestration | Spring Boot service, port 8083, `/actuator/health` |
 | API | `POST /api/price-changes` (submit), approval + query endpoints |
 
 ## 2. Bring-up

@@ -1,22 +1,22 @@
-# Canary rollout for pricing-platform. A pricing bug that ships to 100% of stores at once is a
+# Canary rollout for pricing-orchestration. A pricing bug that ships to 100% of stores at once is a
 # revenue/brand incident, so price-service deploys are rolled out progressively with an SLO gate.
 apiVersion: argoproj.io/v1alpha1
 kind: Rollout
 metadata:
-  name: pricing-platform
+  name: pricing-orchestration
 spec:
   replicas: 4
   selector:
     matchLabels:
-      app: pricing-platform
+      app: pricing-orchestration
   template:
     metadata:
       labels:
-        app: pricing-platform
+        app: pricing-orchestration
     spec:
       containers:
-        - name: pricing-platform
-          image: ghcr.io/REPLACE_ME/pricing-platform:latest
+        - name: pricing-orchestration
+          image: ghcr.io/REPLACE_ME/pricing-orchestration:latest
           ports:
             - containerPort: 8083
           readinessProbe:
@@ -56,6 +56,6 @@ spec:
         prometheus:
           address: http://prometheus.monitoring:9090
           query: |
-            sum(rate(http_server_requests_seconds_count{app="pricing-platform",status=~"5.."}[1m]))
+            sum(rate(http_server_requests_seconds_count{app="pricing-orchestration",status=~"5.."}[1m]))
             /
-            sum(rate(http_server_requests_seconds_count{app="pricing-platform"}[1m]))
+            sum(rate(http_server_requests_seconds_count{app="pricing-orchestration"}[1m]))

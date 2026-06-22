@@ -1,12 +1,12 @@
-# pricing-platform
+# pricing-orchestration
 
-[![CI](https://github.com/REPLACE_ME/pricing-platform/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
+[![CI](https://github.com/REPLACE_ME/pricing-orchestration/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
 
 > Reference implementation of a governed pricing platform built on **MACH** principles and
 > **Domain-Driven Design**. Demonstrates a pluggable **rules engine**, **workflow orchestration**
 > for the price-approval lifecycle (Camunda/Temporal-style state machine) with human-in-the-loop,
 > and a **choreography-based SAGA** with compensation across bounded contexts -- a deliberate
-> contrast to the orchestration SAGA in [`fintech-modernization`](../fintech-modernization).
+> contrast to the orchestration SAGA in [`payments-modernization-platform`](../payments-modernization-platform).
 
 Part of the [Enterprise Platform Reference Architecture](../README.md). Models the merchandising /
 pricing domain. See [`docs/INDUSTRY-APPLICABILITY.md`](docs/INDUSTRY-APPLICABILITY.md).

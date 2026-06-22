@@ -12,7 +12,7 @@ every consumer.
 Use **choreography**: the Pricing context emits `PriceChangePublished`; each context subscribes and
 reacts independently with no central coordinator. Failures are handled with a compensating event
 (`PriceChangeRollbackRequested`) that the Pricing context consumes to roll the proposal back. This is
-deliberately the opposite style from the orchestration SAGA in `fintech-modernization`, to show when
+deliberately the opposite style from the orchestration SAGA in `payments-modernization-platform`, to show when
 each is appropriate.
 
 ## When to use which (the takeaway)

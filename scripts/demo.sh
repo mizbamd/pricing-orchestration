@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Demo against a running pricing-platform (docker compose up --build).
+# Demo against a running pricing-orchestration (docker compose up --build).
 set -euo pipefail
 BASE="${BASE:-http://localhost:8083}"
 say() { printf "\n\033[1;35m== %s ==\033[0m\n" "$1"; }

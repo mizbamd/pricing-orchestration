@@ -12,9 +12,9 @@
     </parent>
 
     <groupId>io.reference.pricing</groupId>
-    <artifactId>pricing-platform</artifactId>
+    <artifactId>pricing-orchestration</artifactId>
     <version>1.0.0</version>
-    <name>pricing-platform</name>
+    <name>pricing-orchestration</name>
     <description>MACH, DDD, rules-engine pricing platform with approval orchestration and choreography saga</description>
 
     <properties>

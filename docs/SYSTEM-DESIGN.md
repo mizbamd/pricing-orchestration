@@ -1,4 +1,4 @@
-# System Design: pricing-platform
+# System Design: pricing-orchestration
 
 ## 1. Problem
 Compute and govern price changes across a large catalog, enforcing business rules and approvals, and

@@ -1,7 +1,7 @@
-name: pricing-platform
+name: pricing-orchestration
 
 services:
-  pricing-platform:
+  pricing-orchestration:
     build:
       context: .
     ports:

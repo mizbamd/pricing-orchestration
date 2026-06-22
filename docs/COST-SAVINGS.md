@@ -1,4 +1,4 @@
-# Cost Savings Analysis: pricing-platform
+# Cost Savings Analysis: pricing-orchestration
 
 Illustrative model of margin protection and operational savings from governed, automated pricing.
 Figures are representative ranges, not a specific company's numbers.

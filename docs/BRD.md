@@ -1,9 +1,9 @@
-# Business Requirements Document (BRD): pricing-platform
+# Business Requirements Document (BRD): pricing-orchestration
 
 | Field | Value |
 |---|---|
 | Document | Business Requirements Document |
-| Product | pricing-platform (price-change governance + propagation) |
+| Product | pricing-orchestration (price-change governance + propagation) |
 | Version | 1.0 |
 | Status | Baselined |
 | Owner | Merchandising / Pricing Platform |
