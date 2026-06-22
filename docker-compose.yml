@@ -1,0 +1,8 @@
+name: pricing-platform
+
+services:
+  pricing-platform:
+    build:
+      context: .
+    ports:
+      - "8083:8083"

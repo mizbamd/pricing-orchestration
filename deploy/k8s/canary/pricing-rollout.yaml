@@ -1,0 +1,61 @@
+# Canary rollout for pricing-platform. A pricing bug that ships to 100% of stores at once is a
+# revenue/brand incident, so price-service deploys are rolled out progressively with an SLO gate.
+apiVersion: argoproj.io/v1alpha1
+kind: Rollout
+metadata:
+  name: pricing-platform
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: pricing-platform
+  template:
+    metadata:
+      labels:
+        app: pricing-platform
+    spec:
+      containers:
+        - name: pricing-platform
+          image: ghcr.io/REPLACE_ME/pricing-platform:latest
+          ports:
+            - containerPort: 8083
+          readinessProbe:
+            httpGet:
+              path: /actuator/health/readiness
+              port: 8083
+          livenessProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: 8083
+  strategy:
+    canary:
+      analysis:
+        templates:
+          - templateName: pricing-slo-gate
+        startingStep: 1
+      steps:
+        - setWeight: 5
+        - pause: { duration: 3m }
+        - setWeight: 25
+        - pause: { duration: 5m }
+        - setWeight: 50
+        - pause: { duration: 5m }
+        - setWeight: 100
+---
+apiVersion: argoproj.io/v1alpha1
+kind: AnalysisTemplate
+metadata:
+  name: pricing-slo-gate
+spec:
+  metrics:
+    - name: error-rate
+      interval: 30s
+      successCondition: result < 0.005
+      failureLimit: 1
+      provider:
+        prometheus:
+          address: http://prometheus.monitoring:9090
+          query: |
+            sum(rate(http_server_requests_seconds_count{app="pricing-platform",status=~"5.."}[1m]))
+            /
+            sum(rate(http_server_requests_seconds_count{app="pricing-platform"}[1m]))
