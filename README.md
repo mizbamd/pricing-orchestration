@@ -8,8 +8,8 @@
 > and a **choreography-based SAGA** with compensation across bounded contexts -- a deliberate
 > contrast to the orchestration SAGA in [`fintech-modernization`](../fintech-modernization).
 
-Part of the [Enterprise Platform Reference Architecture](../README.md). Models "Walmart
-Merchandising / pricing". See [`docs/INDUSTRY-APPLICABILITY.md`](docs/INDUSTRY-APPLICABILITY.md).
+Part of the [Enterprise Platform Reference Architecture](../README.md). Models the merchandising /
+pricing domain. See [`docs/INDUSTRY-APPLICABILITY.md`](docs/INDUSTRY-APPLICABILITY.md).
 
 ## Architecture
 
@@ -53,6 +53,7 @@ docker compose up --build
 ## Documentation
 - [System design + SLOs](docs/SYSTEM-DESIGN.md)
 - [Industry applicability](docs/INDUSTRY-APPLICABILITY.md)
+- Business & governance: [BRD](docs/BRD.md) - [SOP](docs/SOP.md) - [NFR](docs/NFR.md) - [Cost savings](docs/COST-SAVINGS.md)
 - ADRs: [`docs/adr/`](docs/adr/)
 - Canary rollout: [`deploy/k8s/canary/`](deploy/k8s/canary/)
 

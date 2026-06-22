@@ -3,7 +3,7 @@
 Governed change management with rules + approval workflow + safe rollout is not specific to retail
 pricing. It is the shape of any "propose -> validate -> approve -> publish -> propagate" process.
 
-| This repo's concept | Retail / Restaurant (CVS, Uline, McDonald's) | Banking (Capital One, Citi) | Healthcare (UnitedHealth, McKesson) | Asset mgmt / PE (BlackRock) |
+| This repo's concept | Retail / Restaurant | Banking / Payments | Healthcare / Claims | Asset Management / Private Equity |
 |---|---|---|---|---|
 | Price change proposal | Item / menu price change | Fee / rate change | Reimbursement rate change | Fee schedule change |
 | Rules engine (margin, competitive) | Pricing guardrails | Reg/usury limits | Benefit/coverage rules | Mandate / compliance limits |
