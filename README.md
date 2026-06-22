@@ -1,6 +1,6 @@
 # pricing-orchestration
 
-[![CI](https://github.com/REPLACE_ME/pricing-orchestration/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
+[![CI](https://github.com/mizbamd/pricing-orchestration/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
 
 > Reference implementation of a governed pricing platform built on **MACH** principles and
 > **Domain-Driven Design**. Demonstrates a pluggable **rules engine**, **workflow orchestration**

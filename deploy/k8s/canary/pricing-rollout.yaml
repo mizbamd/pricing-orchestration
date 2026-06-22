@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: pricing-orchestration
-          image: ghcr.io/REPLACE_ME/pricing-orchestration:latest
+          image: ghcr.io/mizbamd/pricing-orchestration:latest
           ports:
             - containerPort: 8083
           readinessProbe:
